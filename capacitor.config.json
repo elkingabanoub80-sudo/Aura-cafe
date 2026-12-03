@@ -1,0 +1,11 @@
+{
+  "appId": "com.auracafe.app",
+  "appName": "AURA CAFÉ",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

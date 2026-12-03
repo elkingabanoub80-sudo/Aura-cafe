@@ -1,0 +1,17 @@
+{
+  "name": "aura-cafe-app",
+  "version": "1.0.0",
+  "description": "AURA CAFÉ Official Android App & Menu",
+  "private": true,
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
